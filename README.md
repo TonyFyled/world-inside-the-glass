@@ -63,4 +63,5 @@ js/
     FeatureTour.js
 skills/
   procedural-cinema/          # Custom agent skill used to guide the build (Mode B WebGL2 + Mode A Metal)
+  custom-light-shaders/       # Custom skill documenting GLSL lighting, glass optics, Kelvin rig & pitfalls
 ```
