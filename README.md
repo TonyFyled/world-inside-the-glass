@@ -61,4 +61,6 @@ js/
     InteractionManager.js
     UIController.js
     FeatureTour.js
+skills/
+  procedural-cinema/          # Custom agent skill used to guide the build (Mode B WebGL2 + Mode A Metal)
 ```
