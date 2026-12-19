@@ -1,0 +1,9 @@
+# Large rendered video outputs (exceed GitHub's 100 MB file limit)
+*.mp4
+*.webm
+*.mov
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+node_modules/
